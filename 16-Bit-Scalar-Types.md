@@ -5,7 +5,7 @@ Starting with Shader Model 6.2, we are introducing true 16-bit scalar types with
 # DXIL scalar type
 
 Along with 16-bit scalar types in DXIL, we introduced new keywords for scalars in HLSL to map these values. New type mapping can be summarized in these two rules
- - enable-16bit-types are only allowed in -HV 2018 (default)
+ - enable-16bit-types are only allowed in -HV 2018 or higher
  - min precision types will map to its exact precision types (e.g min16float -> float16_t) in -eanble-16bit-types mode
  - Fixed data width types are allowed starting in HLSL 2018
  - half will be mapped to float16_t on -enable-16bit-types mode
