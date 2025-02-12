@@ -1,3 +1,5 @@
+**Deprecated: See the [Inline SPIR-V](https://github.com/microsoft/DirectXShaderCompiler/wiki/Inline-SPIR%E2%80%90V) wiki page for up-to-date information.**
+
 ### Overview
 
 [GL_EXT_spirv_intrinsics](https://github.com/KhronosGroup/GLSL/pull/157) is a GLSL language extension to support embedding arbitrary SPIR-V instructions in the middle of the GLSL code similar to the inlined assembly in the C code.
