@@ -60,7 +60,7 @@ Small examples  are provided in the [Inline SPIR-V proposal](https://github.com/
 *   `vk::ext_literal`
     *   An attribute that applies to a parameter of a function with the `vk::ext_instruction` attribute.
     *   Parameters of this type must be literal, and the operand to the instruction will be encoded as a literal operand.
-*   `vk::ext_result_id&lt;T>`
+*   `vk::ext_result_id<T>`
     *   This is a type that can be used as a parameter or return type in a function with the `vk::ext_instruction` attribute.
     *   It can be used to avoid the implied store of the return value, and the subsequent load of the operand.
     *   Note: It is discouraged to use this type. In general, the optimizer will be able to remove the stores and loads. Also, the type can be used only in very specific situations, so it does not fit in well with HLSL. For this reason, it may be considered for deprecation in the future.
@@ -70,15 +70,15 @@ Small examples  are provided in the [Inline SPIR-V proposal](https://github.com/
 
 
 
-*   `vk::SpirvOpaqueType&lt;uint OpCode, typename... Operands>`
+*   `vk::SpirvOpaqueType<uint OpCode, typename... Operands>`
     *   A type defined by a SPIR-V instruction with the given opcode.
     *   The operands to the type are given in order in `Operands`.
-    *   If the typename is the type `vk::integral_constant&lt;typename T, T v>`, then the operand will be the id of the `OpConstant` with value `v` and type `T`.
-    *   If the typename is `vk::Literal&lt;typename T>`, where `T` is a `vk::integral_constant`, then the operand will be encoded as a literal with the given value instead of an `OpConstant`.
+    *   If the typename is the type `vk::integral_constant<typename T, T v>`, then the operand will be the id of the `OpConstant` with value `v` and type `T`.
+    *   If the typename is `vk::Literal<typename T>`, where `T` is a `vk::integral_constant`, then the operand will be encoded as a literal with the given value instead of an `OpConstant`.
     *   Otherwise, the operand will be the id of the given type.
     *   This will be considered an opaque type, which will have no size or alignment requirements.
     *   Because the compiler does not know the size and alignment, there are restrictions on where this type can be used. For example, it cannot be used in a StructureBuffer or any other external resource that is required to be fully laid out. 
-*   `vk::SpirvType&lt;uint OpCode, uint size, uint alignment, typename... Operands>`
+*   `vk::SpirvType<uint OpCode, uint size, uint alignment, typename... Operands>`
     *   The same as `vk::SpirvOpaqueType` except that the type will have the given size and alignment requirements.
 *   `vk::ext_storage_class(uint storage_class)`
     *   This attribute applies to a variable declaration. The variable will be placed in the given storage class.
