@@ -227,7 +227,8 @@ wave. Providing an explicit `true` Boolean value returns the number of active no
 This can be implemented more efficiently than a full `WaveActiveSum()` via something
 like:
 
-    result = countbits( waveBallot( bBit ) );
+    uint4 bits = countbits( WaveActiveBallot( bBit ) );
+    uint result = bits.x + bits.y + bits.z + bits.w;
 
 
 #### `<type> WaveActiveSum( <type> expr )`
