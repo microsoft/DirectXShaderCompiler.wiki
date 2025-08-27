@@ -83,7 +83,8 @@ will be 32-bit aligned, leaving 16-bits of padding between the values.
 
 ### "Non-Legacy" packing (-no-legacy-cbuf-layout)
 
-Follows Structured Buffer Packing.
+Deprecated since it was never properly supported by DXC or drivers.
+Original intention: Constant buffer layout matches Structured Buffer Packing layout.
 
 ## Structured Buffer Packing
 
