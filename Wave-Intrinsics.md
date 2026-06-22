@@ -69,8 +69,7 @@ workloads.
 
 `UINT WaveLaneCountMax`: this cap specifies the maximum number of lanes in the
 SIMD wave that this implementation can support. (aka maximum “wavefront size” or
-“warp width”). This cap is reserved for future expansion, and is not expected to
-be used by applications initially.
+“warp width”).
 
 **Operation:**
 --------------
